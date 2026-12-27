@@ -1,2 +1,3 @@
-# cortical-arousal-robustness
-This project seeks to determine the extent to which models trained to detect cortical arousals during sleep from lab-grade ECG data can be modified to function and retain accuracy on lower-frequency, degraded heart rate data from consumer wearables.
+# Cortical arousal robustness
+
+Python 3.14.11. Setup: python3.14 -m venv .venv, activate, then pip install -r requirements.txt.
